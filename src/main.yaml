@@ -282,7 +282,7 @@ $schema: Dialog
           - 「更大自适应尺寸」自适应尺寸可以在更大范围的还原图片原本大小
 
     - 图片:
-        地址: https://res.pandateacher.com/EPEWZSN51616465995579.png
+        地址: https://res.pandateacher.com/B56SFNEU1631787729274.png
         更大自适应尺寸: 是
         对齐: 居中
     
@@ -292,12 +292,12 @@ $schema: Dialog
           - 也可以手动设置图片的大小
 
     - 图片:
-        地址: https://res.pandateacher.com/EPEWZSN51616465995579.png
+        地址: https://res.pandateacher.com/B56SFNEU1631787729274.png
         大小: 1
         对齐: 居中
 
     - 图片:
-        地址: https://res.pandateacher.com/EPEWZSN51616465995579.png
+        地址: https://res.pandateacher.com/B56SFNEU1631787729274.png
         大小: 7
         对齐: 居中
 
