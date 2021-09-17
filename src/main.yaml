@@ -96,6 +96,7 @@ $schema: Dialog
     - Survey:
         type: radio
         title: 你今天穿的什么鞋子？
+        计分: 开始
         options:
           - 标记: A
             内容: 人字拖
